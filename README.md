@@ -78,6 +78,6 @@ FORTWALK_Case_Study_5_Sara_Wadke/
 To repeat the check: open the checker, choose **File Upload**, upload `index.html` and click **Check**.
 
 ## GitHub submission
-1. <mark>Repository: https://github.com/sara-wadke/linux-Assignment-10-Weather-Forecast.git</mark>
+1. <mark>Repository: https://github.com/sara-wadke/FORTWALK-CASE-STUDY-</mark>
 2. Make sure `index.html`, `images/`, `screenshots/`, `README.md`, `REPORT_Sara_Wadke.pdf` and `SUBMISSION_CHECKLIST.md` are uploaded.
 3. Make sure the repository is **public**, then submit its URL in LISA against Case Study No. 5.
