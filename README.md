@@ -5,7 +5,7 @@
 **Roll No.:** 41  
 **Subject:** Full Stack Development – I  
 **Technology:** HTML5 only (no CSS, no JavaScript)  
-<mark>**GitHub Repository:** https://github.com/sara-wadke/linux-Assignment-10-Weather-Forecast.git</mark>
+<mark>**GitHub Repository:** https://github.com/sara-wadke/FORTWALK-CASE-STUDY-</mark>
 
 ## Project overview
 FORTWALK is a single-page HTML5 guide for a hill-fort heritage walk. It provides information about the fort, a six-stop route, three example gates, items to carry and contact details. The page uses semantic HTML, accessible image alternative text, ordered and unordered lists, and in-page navigation.With no css and javscript.
